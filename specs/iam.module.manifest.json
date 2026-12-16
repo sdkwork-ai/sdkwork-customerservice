@@ -8,42 +8,88 @@
       {
         "code": "customerservice.channels.admin.read",
         "description": "Permission customerservice.channels.admin.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "customerservice.customerservice_channels_admin"
       },
       {
         "code": "customerservice.channels.admin.write",
         "description": "Permission customerservice.channels.admin.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "customerservice.customerservice_channels_admin"
       },
       {
         "code": "customerservice.plugins.admin.read",
         "description": "Permission customerservice.plugins.admin.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "customerservice.customerservice_plugins_admin"
       },
       {
         "code": "customerservice.plugins.admin.write",
         "description": "Permission customerservice.plugins.admin.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "customerservice.customerservice_plugins_admin"
       },
       {
         "code": "customerservice.tickets.admin.read",
         "description": "Permission customerservice.tickets.admin.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "customerservice.customerservice_tickets_admin"
       },
       {
         "code": "customerservice.tickets.admin.write",
         "description": "Permission customerservice.tickets.admin.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "customerservice.customerservice_tickets_admin"
       },
       {
         "code": "customerservice.tickets.read",
         "description": "Permission customerservice.tickets.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "customerservice.customerservice_tickets"
       },
       {
         "code": "customerservice.tickets.write",
         "description": "Permission customerservice.tickets.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "customerservice.customerservice_tickets"
+      }
+    ],
+    "groups": [
+      {
+        "code": "customerservice.customerservice_channels_admin",
+        "name": "Channels Admin",
+        "description": "Permission bundle owned by customerservice for channels.admin",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "customerservice.customerservice_plugins_admin",
+        "name": "Plugins Admin",
+        "description": "Permission bundle owned by customerservice for plugins.admin",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "customerservice.customerservice_tickets",
+        "name": "Tickets",
+        "description": "Permission bundle owned by customerservice for tickets",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "customerservice.customerservice_tickets_admin",
+        "name": "Tickets Admin",
+        "description": "Permission bundle owned by customerservice for tickets.admin",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
       }
     ]
   }
