@@ -29,6 +29,12 @@ config/*.local.toml
 apps/*/config/*/*.local.toml
 *.production.env
 configs/topology/*.production.env
+# Generated, non-secret OEM/topology production materializations are release
+# inputs and MUST be committed (ENVIRONMENT_SPEC §5.1.7, OEM_DEPLOYMENT_SPEC).
+!etc/topology/standalone.production.env
+!etc/topology/cloud.production.env
+!etc/topology/overrides/*.production.env
+!etc/oem/*/config/*/*.production.env
 
 # SDKWork local workspace state
 .sdkwork/local/
