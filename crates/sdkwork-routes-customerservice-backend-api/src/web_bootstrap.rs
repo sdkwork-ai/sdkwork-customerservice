@@ -1,7 +1,7 @@
+use std::sync::Arc;
+
 use axum::Router;
-use sdkwork_iam_web_adapter::{
-    wrap_router_with_iam_backend_web_framework, IamWebRequestContextResolver,
-};
+use sdkwork_iam_web_adapter::IamWebRequestContextResolver;
 use sdkwork_web_axum::{with_web_request_context, WebFrameworkLayer};
 use sdkwork_web_core::WebRequestContextProfile;
 
@@ -27,7 +27,8 @@ pub fn wrap_router_with_web_framework(
             public_path_prefixes: customerservice_backend_api_public_path_prefixes(),
             ..WebRequestContextProfile::default()
         })
-        .with_route_manifest(route_manifest);
+        .with_route_manifest(route_manifest)
+        .with_domain_injector(Arc::new(sdkwork_iam_web_adapter::IamAppContextInjector));
     with_web_request_context(router, layer)
 }
 
@@ -37,9 +38,9 @@ pub async fn wrap_router_with_web_framework_from_env(router: Router) -> Router {
 }
 
 pub fn with_backend_request_identity(router: Router) -> Router {
-    wrap_router_with_iam_backend_web_framework(
-        router,
-        IamWebRequestContextResolver::new(None),
-        backend_route_manifest(),
-    )
+    // Request identity is installed by the hosting Web Framework layer (the
+    // standalone wrapper or the composed platform gateway). Never attach a
+    // database-less inner layer here: in production it shadows the verified
+    // resolver and rejects every dual-token request during deploy admission.
+    router
 }

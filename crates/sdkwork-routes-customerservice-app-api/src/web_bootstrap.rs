@@ -1,3 +1,5 @@
+use std::sync::Arc;
+
 use axum::Router;
 use sdkwork_iam_web_adapter::IamWebRequestContextResolver;
 use sdkwork_web_axum::{with_web_request_context, WebFrameworkLayer};
@@ -23,7 +25,8 @@ pub fn wrap_router_with_web_framework(
             public_path_prefixes: customerservice_app_api_public_path_prefixes(),
             ..WebRequestContextProfile::default()
         })
-        .with_route_manifest(route_manifest);
+        .with_route_manifest(route_manifest)
+        .with_domain_injector(Arc::new(sdkwork_iam_web_adapter::IamAppContextInjector));
     with_web_request_context(router, layer)
 }
 
