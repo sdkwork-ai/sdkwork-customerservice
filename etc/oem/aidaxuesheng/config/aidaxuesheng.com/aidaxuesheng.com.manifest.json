@@ -4,7 +4,7 @@
   "oem": {
     "key": "aidaxuesheng",
     "domain": "aidaxuesheng.com",
-    "bindingSha256": "3352411cf6507a49f56e9c228c6c4ba8bec42229b376fd798e08490a417b7d53",
+    "bindingSha256": "2cd820899a6dad25656be232895b0690e3bc070684db4a6d5f32b2b7c73f2c13",
     "bindingPath": "etc/oem/aidaxuesheng/oem.json"
   },
   "files": [
@@ -13,7 +13,7 @@
       "format": "flutter",
       "profileId": "cloud.demo",
       "runtimeTarget": "flutter-android",
-      "sha256": "dd0abf6d6e0a13167d6d41ddfe80278ad20f7c2e6d68f8ed40dc68a2a8df78ce",
+      "sha256": "d355c8610330de3a6958f1c5e1d612829019972e0153cab841f0fc36ea84e280",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -21,7 +21,7 @@
       "format": "flutter",
       "profileId": "cloud.development",
       "runtimeTarget": "flutter-android",
-      "sha256": "8ecbc5974481484c69e2e8bb529337fe23766554a1b7ad2f5e29262420393cef",
+      "sha256": "26420b5f4bb781ea33b3dc976f05e61d7c3ecfec7bae1a57d218ba65cabb08fc",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -29,7 +29,7 @@
       "format": "flutter",
       "profileId": "cloud.production",
       "runtimeTarget": "flutter-android",
-      "sha256": "ef547da44e2b846c035fce2fa02ae8db4d8b32dcc779cbc4980f41d3b08f6fb3",
+      "sha256": "56a1f2b478a3146a33ed21208cedcb708103eb389e8478f4d47f4db7f84a308f",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -37,7 +37,7 @@
       "format": "flutter",
       "profileId": "cloud.staging",
       "runtimeTarget": "flutter-android",
-      "sha256": "9dd8a944ddb574aaaae3df3af1c7c4ed4f86b52c0a303998c8c51c7232be71de",
+      "sha256": "3e7dc7e6607d32f35677f585dad8e0c0d250d1d4d74b46ae32007b9b6974bf7b",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -45,7 +45,7 @@
       "format": "flutter",
       "profileId": "cloud.test",
       "runtimeTarget": "flutter-android",
-      "sha256": "b77334e7c4c529c9fe3c5008e27ae672e72a6be489ba2d970aaf9b5bcaed9e1e",
+      "sha256": "663372e79e712aefa21e0e54ba0de0775c5d174a1c532bd7d0cb3de4d85f7504",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -53,7 +53,7 @@
       "format": "flutter",
       "profileId": "standalone.demo",
       "runtimeTarget": "flutter-android",
-      "sha256": "0c3c917d748446262408d3046b7f30d5d369eaf5ab5237acff6198b3df0e69c7",
+      "sha256": "06355805bce2f040316c3e6d002ba2781aec415e93b799c25f363c61ed78ba31",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -61,7 +61,7 @@
       "format": "flutter",
       "profileId": "standalone.development",
       "runtimeTarget": "flutter-android",
-      "sha256": "9393862049c35f516a7e450cc90a80a49797db521a1b1cb5169d965071244147",
+      "sha256": "e52cd2a4b4272c2c82d03ca109e7664a135bc2ce6661d4109851914bc154f4e8",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -69,7 +69,7 @@
       "format": "flutter",
       "profileId": "standalone.production",
       "runtimeTarget": "flutter-android",
-      "sha256": "10a478358c476fb828b88d1f40a7254fbbc5880a364f40034919bf683870a72f",
+      "sha256": "e36ad01162b62e9b4ee8d8f4c48388cfcae0bb4e6837bf4339b953ec0a608dbe",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -77,7 +77,7 @@
       "format": "flutter",
       "profileId": "standalone.staging",
       "runtimeTarget": "flutter-android",
-      "sha256": "550127b0ef21179de2369304248c6860578e8b5a268456e752cc554237826139",
+      "sha256": "077912ed722b9464e48f98df5663f1e5e25e76edb2de1eeb0cb0353b38117777",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -85,7 +85,7 @@
       "format": "flutter",
       "profileId": "standalone.test",
       "runtimeTarget": "flutter-android",
-      "sha256": "5fceaa831726f5eb96833d6ad7ee6e0c969e9844b2a32bd8bb40f0d5031c32fd",
+      "sha256": "b0d6269d402b6809456a2c6a5269a08e804d408d237e63938d4c7f5ad4f1f1ac",
       "surfaceId": "sdkwork-customerservice-flutter"
     },
     {
@@ -93,7 +93,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "2cea6c7dc09823d40f21c9233f80e010e62523beb3a0e6d1befbc9210b78811d",
+      "sha256": "fc39fe54d58187ce6ebf4a96a98b371d51b6f8c1d2b840c7903621d2078210d3",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -101,7 +101,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "de89c434d58cfdfb83bb51ee6bbdc3291756ee86c0bfb4bcc2e61cafef5041ba",
+      "sha256": "203685bdcb0baa3912c6d0e1a79c778fbbea3aea29066458fceaab4b4fed61e2",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -109,7 +109,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "9489ec0821ece7ad02338fb9e2fde296dff9904402435ec473576076345d065f",
+      "sha256": "872debce3c55c434f326eebb8aea765f41f62331a4bea072bc485f1723e94b69",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -117,7 +117,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "bbcfc0a3c6d29ec6307f2faa290e6d206a1496e82c690bee9afb05ef10cda408",
+      "sha256": "0c27b17479b6a5ed0bd0c7f69348ea9af31c88e79c80c707ab4f487f04f976b4",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -125,7 +125,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "03abcbb8e781d68749c7d55f89631dc17b931bbb07d11b24f0cd8d6aee65beaf",
+      "sha256": "394690020b47f720af3b1627c8b806851eac29feade8578d0012107f8ec82113",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -133,7 +133,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "3ddb7fa5b82deff0ff6317c14076b3b554931ff209051a061b90eaa1da55675a",
+      "sha256": "c9d22f6ca2937ad5a18af03334adb81c892c6ccd160dfdcb144eaeba31de4b97",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -141,7 +141,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "383036acf4e09155555b79b17254fad5f91ffd5ff799fe5dcda63917c07e9290",
+      "sha256": "d2f1e7eda63a7aed589028f26f24c925aebf08bcbfbac92b8b9a3b3ac219a162",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -149,7 +149,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "67a2c809432c90fc6b642d663d7675e65398bfffe35be27ee47bc1c36c212a45",
+      "sha256": "6202f2cece4c9edb4fab9e6b0f4000119ef051dc3d5964965751fa197a8cb991",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -157,7 +157,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "4b5ed79c713c1b47bf0e70f1a261df534f6da1de0baeba5de7850c9e998f32f7",
+      "sha256": "3e295a2cc90c12faa70c60ecbdb8acd6990b7be419f3bc8ad4c4b9b814c9483a",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -165,7 +165,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "94fac9f5b18feb5fded2fc211dc27e8229fd5e482fcc4e0a6d53ac3452cde340",
+      "sha256": "6f93a16e9b7cf29783b165e7fd55896e983d9eb180383308533ac85216532db5",
       "surfaceId": "sdkwork-customerservice-h5"
     },
     {
@@ -173,7 +173,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "5b00bb81dee7ff0fe4c8c0b7c76e9cb7dc027ddb96a2dbe980d63a8814408710",
+      "sha256": "dda04e5966a2b2b708e9a5e79d897563ca420eaf33243a0bc5522066ef524681",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -181,7 +181,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "434198b11af929872b8a26a5fb91b32e25d2153e2aca53dbf2c961ea7b84effb",
+      "sha256": "58c5ab1af261f0fcd05c9a3c17b8528fb59e7842c24043a6c673711c0ac019c6",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -189,7 +189,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "94d8a0d41a2892485490cd65725a27f881b3d8b4d713ae23142189fa4ce33de9",
+      "sha256": "94c9a822da777a6abf530d6e8c4e29e475fff8dbbab62a11c813579f161ff923",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -197,7 +197,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "b497f099dbb7abf4b1c28e965544835daf171c4e2ce6922ec3796a2fa9d74a3c",
+      "sha256": "db3a2c4a22bae7105204522cfde96c78d7333259577b977b535158af95ebd8d7",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -205,7 +205,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "b8fcff7f15da263030282b71b7003f5961507454a9a4bab0cea6f9c548e326ac",
+      "sha256": "5759fdfe41e9440c3aba932ce8c813fab043e47a5d71d0e8eca283b53af48909",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -213,7 +213,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "49a76fedab9d9ab2edb214c8988a37ee1098270581323de4b8ec03768d5110bd",
+      "sha256": "13a36c2771921e20e26b340f113e9f854e3c1acff5439a835a09b0c72d9af329",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -221,7 +221,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "1c8773b21d6c50fda7975ff09a8db104f6124f33607574d3de8c780489c321d1",
+      "sha256": "099dba98bdccc4c45709aaf7474e46eaa236ef277249407d5c5d18ed7ea255c5",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -229,7 +229,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "0ff2699cbe01b5b6b6328696456cc0e1e6e35e6f6f69fc9499deba64bcf5fcf8",
+      "sha256": "2bdbe3786bd5284fdff043eb6e9308146c9c93f0633d61ea1d1a35b842080811",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -237,7 +237,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "b8d66cf02fb8824913f2d36e6867d298471dd66542eb9a35f5c9e49da5e30643",
+      "sha256": "1013abfcc9b6a4dcb9e92c1e9bc9c1e64df12d967852809ef1f092a41339fe79",
       "surfaceId": "sdkwork-customerservice-pc"
     },
     {
@@ -245,7 +245,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "5b90c784badc8448f4b79ea33903f8a927379e865a94a3e1604d6ffeb9e9fa2c",
+      "sha256": "c1c505417c9cb03b5c553a92bcd6cb302401560c97327f592546d0bc5316d3a2",
       "surfaceId": "sdkwork-customerservice-pc"
     }
   ]

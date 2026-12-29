@@ -75,16 +75,16 @@
   },
   "surfaces": {
     "sdkwork-customerservice-h5": {
-      "deployApplicationId": "390908513737510912",
-      "deployApplicationUuid": "9cf5c14b-18bd-4ef3-a696-94c89f9564b3"
+      "deployApplicationId": "396338811379912704",
+      "deployApplicationUuid": "c7c0012b-b788-469c-affc-671a146010bb"
     },
     "sdkwork-customerservice-pc": {
-      "deployApplicationId": "390908513833979904",
-      "deployApplicationUuid": "3ef526bb-12df-46fe-a28a-8eefaea0331d"
+      "deployApplicationId": "396339443864178688",
+      "deployApplicationUuid": "e63ea5be-25f4-4461-945c-fb3c80e079ea"
     },
     "sdkwork-customerservice-flutter": {
-      "deployApplicationId": "390908511959126016",
-      "deployApplicationUuid": "90a13142-3328-44ca-8fed-c37f79c2f9c4"
+      "deployApplicationId": "396338487915188224",
+      "deployApplicationUuid": "36f92381-cfa5-4800-907b-7ce1823786a3"
     }
   },
   "tokens": {
@@ -94,7 +94,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390908511967514625",
-    "deployApplicationUuid": "f20338e3-be6b-4607-84ff-a0af631c8aa4"
+    "deployApplicationId": "396338489332862977",
+    "deployApplicationUuid": "68992685-77c4-43fb-b666-4eaabb625a67"
   }
 }
