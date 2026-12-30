@@ -75,19 +75,7 @@
       "lifecycle_status": "active"
     },
     {
-      "table_name": "communication_cs_plugin_event_log",
-      "owner": "customerservice-platform",
-      "compliance_level": "L3",
-      "lifecycle_status": "active"
-    },
-    {
       "table_name": "communication_cs_plugin_goofish_order",
-      "owner": "customerservice-platform",
-      "compliance_level": "L2",
-      "lifecycle_status": "active"
-    },
-    {
-      "table_name": "communication_cs_plugin_goofish_fulfillment_card",
       "owner": "customerservice-platform",
       "compliance_level": "L2",
       "lifecycle_status": "active"

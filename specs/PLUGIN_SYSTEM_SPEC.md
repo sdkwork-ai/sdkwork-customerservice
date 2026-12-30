@@ -329,7 +329,7 @@ Per `SECURITY_SPEC.md`:
 - Credentials encrypted at rest; access only through host credential service.
 - Internal control API authenticated via service identity (standalone: loopback; cloud: mTLS/JWT).
 - Plugin workers MUST NOT expose marketplace credentials to browser clients.
-- Audit: `communication_cs_plugin_event_log` for session refresh, delivery block, send failures.
+- Audit: plugin diagnostics currently use structured tracing; host event-log persistence is not provisioned.
 
 ## 13. Verification
 

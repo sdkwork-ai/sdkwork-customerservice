@@ -1,13 +1,14 @@
-contract_version: 1.0.0
-schemaVersion: 1
-kind: sdkwork.database.contract
+schema_version: 1
+kind: sdkwork.database.schema
 database_role: authoritative-server
-moduleId: customerservice
-owner: customerservice-platform
-tablePrefix: communication_
+module_id: customerservice
+contract_version: 1.0.0
+owner_team: customerservice-platform
+compliance_level: L2
 engines:
   - postgres
 table_prefix: communication_
+owner: customerservice-platform
 tables:
   - name: communication_cs_ticket
     primaryKey: id
@@ -66,18 +67,8 @@ tables:
     tenantScoped: true
     complianceLevel: L2
     description: Delivery block rule configuration (registry-backed)
-  - name: communication_cs_plugin_event_log
-    primaryKey: id
-    tenantScoped: true
-    complianceLevel: L3
-    description: Audit trail for plugin/session/delivery events
   - name: communication_cs_plugin_goofish_order
     primaryKey: id
     tenantScoped: true
     complianceLevel: L2
     description: Goofish order overlay (plugin-owned)
-  - name: communication_cs_plugin_goofish_fulfillment_card
-    primaryKey: id
-    tenantScoped: true
-    complianceLevel: L2
-    description: Goofish virtual fulfillment card overlay

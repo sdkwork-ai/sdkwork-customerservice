@@ -191,18 +191,3 @@ tables:
       action_config: { type: json, required: true }
       created_at: { type: instant, required: true }
       updated_at: { type: instant, required: true }
-  communication_cs_plugin_event_log:
-    profile: audit_log
-    systemOfRecord: true
-    writeOwner: customerservice-platform
-    complianceLevel: L3
-    tenantScoped: true
-    columns:
-      id: { type: uuid, required: true, primaryKey: true }
-      tenant_id: { type: uuid, required: true }
-      account_id: { type: uuid, required: false, references: communication_cs_channel_account.id }
-      plugin_code: { type: string, required: true }
-      event_type: { type: string, required: true }
-      severity: { type: enum_string, required: true, values: [debug, info, warn, error] }
-      payload: { type: json, required: true }
-      created_at: { type: instant, required: true }

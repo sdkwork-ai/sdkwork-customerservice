@@ -31,21 +31,3 @@ tables:
       - name: ux_communication_cs_plugin_goofish_order_external
         unique: true
         columns: [tenant_id, account_id, external_order_id]
-  communication_cs_plugin_goofish_fulfillment_card:
-    profile: configuration
-    systemOfRecord: true
-    writeOwner: sdkwork-customerservice-plugin-goofish
-    complianceLevel: L2
-    tenantScoped: true
-    mapsFromReference:
-      xianyu-auto-reply: Card / CardItemRelation
-    columns:
-      id: { type: uuid, required: true, primaryKey: true }
-      tenant_id: { type: uuid, required: true }
-      account_id: { type: uuid, required: true, references: communication_cs_channel_account.id }
-      card_name: { type: string, required: true }
-      card_kind: { type: enum_string, required: true, values: [text, data, image, api] }
-      content: { type: json, required: true }
-      enabled: { type: boolean, required: true }
-      created_at: { type: instant, required: true }
-      updated_at: { type: instant, required: true }

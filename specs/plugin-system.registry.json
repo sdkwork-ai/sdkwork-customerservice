@@ -77,8 +77,7 @@
     "communication_cs_channel_conversation",
     "communication_cs_channel_message",
     "communication_cs_auto_reply_rule",
-    "communication_cs_delivery_block_rule",
-    "communication_cs_plugin_event_log"
+    "communication_cs_delivery_block_rule"
   ],
   "verification": {
     "commands": [
