@@ -36,7 +36,7 @@ pnpm db:materialize:contract
 This module is in **initialization state** for greenfield deployments:
 
 1. **Baseline**: `database/ddl/baseline/{engine}/0001_customerservice_baseline.sql` contains the consolidated DDL snapshot.
-2. **Migrations**: `database/migrations/{engine}/` carries ordered incremental changes, including `0003_customerservice_retire_unused_plugin_tables.up.sql`.
+2. **Migrations** - `database/migrations/{engine}/` carries 3 ordered incremental migration(s); the committed baseline plus these migrations replay to the current contract.
 3. **Drift**: run `pnpm db:drift:check` before release.
 
 ## Commands
