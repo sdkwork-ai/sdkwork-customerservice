@@ -67,7 +67,7 @@ CREATE TABLE IF NOT EXISTS communication_cs_ticket_attachment (
 CREATE INDEX IF NOT EXISTS idx_communication_cs_ticket_attachment_ticket
   ON communication_cs_ticket_attachment (ticket_id, created_at);
 
--- folded migration: migrations/postgres/0002_customerservice_plugin_system.sql
+-- baseline legacy block: migrations/postgres/0002_customerservice_plugin_system.sql
 -- SDKWork customerservice plugin system (communication domain)
 -- Migration: 0002_customerservice_plugin_system
 -- Spec: specs/PLUGIN_SYSTEM_SPEC.md
@@ -275,7 +275,7 @@ VALUES
   )
 ON CONFLICT (plugin_code) DO NOTHING;
 
--- folded migration: migrations/postgres/0003_customerservice_plugin_goofish_overlay.sql
+-- baseline legacy block: migrations/postgres/0003_customerservice_plugin_goofish_overlay.sql
 -- SDKWork customerservice Goofish plugin overlay tables
 -- Migration: 0003_customerservice_plugin_goofish_overlay
 -- Spec: plugins/sdkwork-customerservice-plugin-goofish/docs/schema-registry/overlays/goofish.tables.yaml
