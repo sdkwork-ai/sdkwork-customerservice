@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:1ed186c04532cc0af7af7fbce9c32b71c487067fda8d9a79e8a66bd0473eb041",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-customerservice-app-sdk",
+  "sdkName": "sdkwork-customerservice-app-sdk",
+  "title": "SDKWork Customer Service App SDK",
+  "sdkOwner": "sdkwork-customerservice",
+  "apiAuthority": "sdkwork-customerservice-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/customerservice-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/customerservice-app-sdk",
+      "transportPackageName": "sdkwork-customerservice-app-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-app-sdk-typescript",
+      "generatedOutput": "sdkwork-customerservice-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-customerservice-app-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/customerservice-app-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-customerservice-app-sdk",
+      "transportPackageName": "sdkwork-customerservice-app-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-app-sdk-python",
+      "generatedOutput": "sdkwork-customerservice-app-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-customerservice-app-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-customerservice-app-sdk",
+      "transportPackageName": "sdkwork-customerservice-app-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-app-sdk-go",
+      "generatedOutput": "sdkwork-customerservice-app-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-customerservice-app-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-customerservice-app-sdk",
+      "transportPackageName": "sdkwork-customerservice-app-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-app-sdk-java",
+      "generatedOutput": "sdkwork-customerservice-app-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-customerservice-app-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-customerservice-app-sdk",
+      "transportPackageName": "sdkwork-customerservice-app-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-app-sdk-rust",
+      "generatedOutput": "sdkwork-customerservice-app-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-customerservice-app-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "customerServiceTickets.customerservice.tickets",
+      "tag": "customerServiceTickets",
+      "operations": [
+        {
+          "operationId": "customerservice.tickets.list",
+          "callPath": "customerServiceTickets.customerservice.tickets.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/customer_services/tickets",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.tickets.create",
+          "callPath": "customerServiceTickets.customerservice.tickets.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/customer_services/tickets",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.tickets.retrieve",
+          "callPath": "customerServiceTickets.customerservice.tickets.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/customer_services/tickets/{ticketId}",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServiceTickets.customerservice.tickets.attachments",
+      "tag": "customerServiceTickets",
+      "operations": [
+        {
+          "operationId": "customerservice.tickets.attachments.list",
+          "callPath": "customerServiceTickets.customerservice.tickets.attachments.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/customer_services/tickets/{ticketId}/attachments",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.tickets.attachments.create",
+          "callPath": "customerServiceTickets.customerservice.tickets.attachments.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/customer_services/tickets/{ticketId}/attachments",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServiceTickets.customerservice.tickets.messages",
+      "tag": "customerServiceTickets",
+      "operations": [
+        {
+          "operationId": "customerservice.tickets.messages.list",
+          "callPath": "customerServiceTickets.customerservice.tickets.messages.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/customer_services/tickets/{ticketId}/messages",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.tickets.messages.create",
+          "callPath": "customerServiceTickets.customerservice.tickets.messages.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/customer_services/tickets/{ticketId}/messages",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-drive-app-sdk",
+      "role": "drive-media-resource-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-drive.app",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/drive-app-sdk",
+        "rust": "sdkwork-drive-app-sdk",
+        "java": "com.sdkwork:sdkwork-drive-app-sdk",
+        "python": "sdkwork-drive-app-sdk",
+        "go": "github.com/sdkwork/sdkwork-drive-app-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/customerservice-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-customerservice-app-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": "node sdks/sdkwork-customerservice-app-sdk/bin/generate-sdk.mjs",
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node tools/customerservice_sdk_generate.mjs --check --family sdkwork-customerservice-app-sdk"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

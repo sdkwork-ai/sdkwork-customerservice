@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:01027b49962e0277e3e294caf4ebbd28ba75c1ebbecccfc24afbb43a31d3d785",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-customerservice-internal-sdk",
+  "sdkName": "sdkwork-customerservice-internal-sdk",
+  "title": "SDKWork Customer Service Backend SDK",
+  "sdkOwner": "sdkwork-customerservice",
+  "apiAuthority": "sdkwork-customerservice-internal-api",
+  "apiPrefix": "/internal/v3/api",
+  "surface": "internal-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "ingress-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/customerservice-internal-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/customerservice-internal-sdk",
+      "transportPackageName": "sdkwork-customerservice-internal-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-internal-sdk-typescript",
+      "generatedOutput": "sdkwork-customerservice-internal-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-customerservice-internal-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/customerservice-internal-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-customerservice-internal-sdk",
+      "transportPackageName": "sdkwork-customerservice-internal-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-internal-sdk-python",
+      "generatedOutput": "sdkwork-customerservice-internal-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-customerservice-internal-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-customerservice-internal-sdk",
+      "transportPackageName": "sdkwork-customerservice-internal-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-internal-sdk-go",
+      "generatedOutput": "sdkwork-customerservice-internal-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-customerservice-internal-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-customerservice-internal-sdk",
+      "transportPackageName": "sdkwork-customerservice-internal-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-internal-sdk-java",
+      "generatedOutput": "sdkwork-customerservice-internal-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-customerservice-internal-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-customerservice-internal-sdk",
+      "transportPackageName": "sdkwork-customerservice-internal-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-internal-sdk-rust",
+      "generatedOutput": "sdkwork-customerservice-internal-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-customerservice-internal-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "customerServicePluginRuntime.customerservice.plugins.internal.accounts",
+      "tag": "customerServicePluginRuntime",
+      "operations": [
+        {
+          "operationId": "customerservice.plugins.internal.accounts.start",
+          "callPath": "customerServicePluginRuntime.customerservice.plugins.internal.accounts.start",
+          "action": "start",
+          "httpMethod": "POST",
+          "path": "/internal/v3/api/customer_services/plugins/{pluginCode}/accounts/{accountId}/start",
+          "auth": "ingress-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.plugins.internal.accounts.stop",
+          "callPath": "customerServicePluginRuntime.customerservice.plugins.internal.accounts.stop",
+          "action": "stop",
+          "httpMethod": "POST",
+          "path": "/internal/v3/api/customer_services/plugins/{pluginCode}/accounts/{accountId}/stop",
+          "auth": "ingress-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.plugins.internal.accounts.status",
+          "callPath": "customerServicePluginRuntime.customerservice.plugins.internal.accounts.status",
+          "action": "status",
+          "httpMethod": "GET",
+          "path": "/internal/v3/api/customer_services/plugins/{pluginCode}/accounts/{accountId}/status",
+          "auth": "ingress-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.plugins.internal.accounts.sendMessage",
+          "callPath": "customerServicePluginRuntime.customerservice.plugins.internal.accounts.sendMessage",
+          "action": "sendMessage",
+          "httpMethod": "POST",
+          "path": "/internal/v3/api/customer_services/plugins/{pluginCode}/accounts/{accountId}/send_message",
+          "auth": "ingress-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.plugins.internal.accounts.deliveryPreCheck",
+          "callPath": "customerServicePluginRuntime.customerservice.plugins.internal.accounts.deliveryPreCheck",
+          "action": "deliveryPreCheck",
+          "httpMethod": "POST",
+          "path": "/internal/v3/api/customer_services/plugins/{pluginCode}/accounts/{accountId}/delivery_pre_check",
+          "auth": "ingress-token",
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/customerservice-internal-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-customerservice-internal-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node tools/customerservice_sdk_generate.mjs --check --family sdkwork-customerservice-internal-sdk"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

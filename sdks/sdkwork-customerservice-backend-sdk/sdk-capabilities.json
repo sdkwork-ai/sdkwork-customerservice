@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:daddb7b461bfd37f48c72c5a0786057a690510a99554d2260fcef2a300991bbf",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-customerservice-backend-sdk",
+  "sdkName": "sdkwork-customerservice-backend-sdk",
+  "title": "SDKWork Customer Service Backend SDK",
+  "sdkOwner": "sdkwork-customerservice",
+  "apiAuthority": "sdkwork-customerservice-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/customerservice-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/customerservice-backend-sdk",
+      "transportPackageName": "sdkwork-customerservice-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-customerservice-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-customerservice-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/customerservice-backend-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-customerservice-backend-sdk",
+      "transportPackageName": "sdkwork-customerservice-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-backend-sdk-python",
+      "generatedOutput": "sdkwork-customerservice-backend-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-customerservice-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-customerservice-backend-sdk",
+      "transportPackageName": "sdkwork-customerservice-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-backend-sdk-go",
+      "generatedOutput": "sdkwork-customerservice-backend-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-customerservice-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-customerservice-backend-sdk",
+      "transportPackageName": "sdkwork-customerservice-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-backend-sdk-java",
+      "generatedOutput": "sdkwork-customerservice-backend-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-customerservice-backend-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-customerservice-backend-sdk",
+      "transportPackageName": "sdkwork-customerservice-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-customerservice-backend-sdk-rust",
+      "generatedOutput": "sdkwork-customerservice-backend-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-customerservice-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts",
+      "tag": "customerServiceChannelsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.channels.admin.accounts.list",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/channels/accounts",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.accounts.create",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/customer_services/channels/accounts",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.accounts.update",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/customer_services/channels/accounts/{accountId}",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.credentials",
+      "tag": "customerServiceChannelsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.channels.admin.accounts.credentials.create",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.credentials.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/customer_services/channels/accounts/{accountId}/credentials",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.runtime",
+      "tag": "customerServiceChannelsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.channels.admin.accounts.runtime.start",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.runtime.start",
+          "action": "start",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/customer_services/channels/accounts/{accountId}/runtime/start",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.accounts.runtime.stop",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.runtime.stop",
+          "action": "stop",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/customer_services/channels/accounts/{accountId}/runtime/stop",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.accounts.runtime.retrieve",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.accounts.runtime.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/channels/accounts/{accountId}/runtime/status",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServiceChannelsAdmin.customerservice.channels.admin.autoReplyRules",
+      "tag": "customerServiceChannelsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.channels.admin.autoReplyRules.list",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.autoReplyRules.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/channels/auto_reply_rules",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.autoReplyRules.create",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.autoReplyRules.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/customer_services/channels/auto_reply_rules",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.autoReplyRules.update",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.autoReplyRules.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/customer_services/channels/auto_reply_rules/{ruleId}",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.autoReplyRules.delete",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.autoReplyRules.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/backend/v3/api/customer_services/channels/auto_reply_rules/{ruleId}",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServiceChannelsAdmin.customerservice.channels.admin.deliveryBlockRules",
+      "tag": "customerServiceChannelsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.channels.admin.deliveryBlockRules.retrieve",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.deliveryBlockRules.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/channels/delivery_block_rules/catalog",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.deliveryBlockRules.list",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.deliveryBlockRules.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/channels/accounts/{accountId}/delivery_block_rules",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.channels.admin.deliveryBlockRules.update",
+          "callPath": "customerServiceChannelsAdmin.customerservice.channels.admin.deliveryBlockRules.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/backend/v3/api/customer_services/channels/accounts/{accountId}/delivery_block_rules",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServicePluginsAdmin.customerservice.plugins.admin",
+      "tag": "customerServicePluginsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.plugins.admin.list",
+          "callPath": "customerServicePluginsAdmin.customerservice.plugins.admin.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/plugins",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServicePluginsAdmin.customerservice.plugins.admin.enablement",
+      "tag": "customerServicePluginsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.plugins.admin.enablement.update",
+          "callPath": "customerServicePluginsAdmin.customerservice.plugins.admin.enablement.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/backend/v3/api/customer_services/plugins/{pluginCode}/enablement",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServiceTicketsAdmin.customerservice.tickets.admin",
+      "tag": "customerServiceTicketsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.tickets.admin.list",
+          "callPath": "customerServiceTicketsAdmin.customerservice.tickets.admin.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/tickets",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.tickets.admin.retrieve",
+          "callPath": "customerServiceTicketsAdmin.customerservice.tickets.admin.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/tickets/{ticketId}",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.tickets.admin.update",
+          "callPath": "customerServiceTicketsAdmin.customerservice.tickets.admin.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/customer_services/tickets/{ticketId}",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "customerServiceTicketsAdmin.customerservice.tickets.admin.messages",
+      "tag": "customerServiceTicketsAdmin",
+      "operations": [
+        {
+          "operationId": "customerservice.tickets.admin.messages.list",
+          "callPath": "customerServiceTicketsAdmin.customerservice.tickets.admin.messages.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/customer_services/tickets/{ticketId}/messages",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "customerservice.tickets.admin.messages.create",
+          "callPath": "customerServiceTicketsAdmin.customerservice.tickets.admin.messages.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/customer_services/tickets/{ticketId}/messages",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/customerservice-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-customerservice-backend-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": "node sdks/sdkwork-customerservice-backend-sdk/bin/generate-sdk.mjs",
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node tools/customerservice_sdk_generate.mjs --check --family sdkwork-customerservice-backend-sdk"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
